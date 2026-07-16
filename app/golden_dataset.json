@@ -1,0 +1,103 @@
+[
+  {
+    "input": "What is the primary objective of Control 01?",
+    "expected_output": "The primary objective of Control 01 is to actively manage, inventory, track, and correct all enterprise assets connected to the infrastructure physically, virtually, remotely, and within cloud environments.",
+    "context": ["Control 01 Inventory and Control of Enterprise Assets. Actively manage (inventory, track, and correct) all enterprise assets (end-user devices, including portable and mobile; network devices; non-computing/Internet of Things (IoT) devices; and servers) connected to the infrastructure physically, virtually, remotely, and those within cloud environments."]
+  },
+  {
+    "input": "Why is the inventory of software assets critical (Control 02)?",
+    "expected_output": "It is critical because attackers continuously scan for vulnerable software. A complete inventory helps ensure that only authorized software is installed and allows organizations to track and patch vulnerabilities.",
+    "context": ["Control 02 Inventory and Control of Software Assets. Why is this Control critical? Attackers continuously scan organizations for vulnerable software that can be exploited. A complete software inventory is a foundational step in securing an enterprise."]
+  },
+  {
+    "input": "What does Control 03 recommend for Data Protection?",
+    "expected_output": "Control 03 recommends developing processes and technical controls to identify, classify, securely handle, retain, and dispose of data.",
+    "context": ["Control 03 Data Protection. Develop processes and technical controls to identify, classify, securely handle, retain, and dispose of data."]
+  },
+  {
+    "input": "According to Control 04, how should enterprise assets and software be configured?",
+    "expected_output": "They should be configured securely, meaning establishing and maintaining secure configurations for enterprise assets and software.",
+    "context": ["Control 04 Secure Configuration of Enterprise Assets and Software. Establish and maintain secure configurations for enterprise assets (end-user devices, including portable and mobile; network devices; non-computing/IoT devices; and servers) and software (operating systems and applications)."]
+  },
+  {
+    "input": "What is the purpose of Account Management in Control 05?",
+    "expected_output": "The purpose is to use processes and tools to assign and manage authorization to credentials for user accounts, including administrator accounts, as well as service accounts.",
+    "context": ["Control 05 Account Management. Use processes and tools to assign and manage authorization to credentials for user accounts, including administrator accounts, as well as service accounts, to enterprise assets and software."]
+  },
+  {
+    "input": "How does Access Control Management (Control 06) protect credentials?",
+    "expected_output": "It uses processes and tools to create, assign, manage, and revoke access credentials and privileges for all enterprise assets and software.",
+    "context": ["Control 06 Access Control Management. Use processes and tools to create, assign, manage, and revoke access credentials and privileges for user, administrator, and service accounts for enterprise assets and software."]
+  },
+  {
+    "input": "What is the focus of Continuous Vulnerability Management (Control 07)?",
+    "expected_output": "The focus is to develop a plan to continuously assess and track vulnerabilities on all enterprise assets, in order to remediate, and minimize, the window of opportunity for attackers.",
+    "context": ["Control 07 Continuous Vulnerability Management. Develop a plan to continuously assess and track vulnerabilities on all enterprise assets within the enterprise's infrastructure, in order to remediate, and minimize, the window of opportunity for attackers."]
+  },
+  {
+    "input": "How long must audit logs be retained according to the CIS guidelines?",
+    "expected_output": "Audit logs must be retained across enterprise assets for a minimum of 90 days.",
+    "context": ["Retain audit logs across enterprise assets for a minimum of 90 days."]
+  },
+  {
+    "input": "What is the goal of Control 09 regarding Email and Web Browsers?",
+    "expected_output": "The goal is to improve protections and detections of threats from email and web vectors, as these are the primary ways attackers interact with users.",
+    "context": ["Control 09 Email and Web Browser Protections. Improve protections and detections of threats from email and web vectors, as these are opportunities for attackers to manipulate human behavior through direct engagement."]
+  },
+  {
+    "input": "How does Control 10 define Malware Defenses?",
+    "expected_output": "It defines them as preventing or controlling the installation, spread, and execution of malicious applications, code, or scripts on enterprise assets.",
+    "context": ["Control 10 Malware Defenses. Prevent or control the installation, spread, and execution of malicious applications, code, or scripts on enterprise assets."]
+  },
+  {
+    "input": "What does Control 11 state about Data Recovery?",
+    "expected_output": "Control 11 states that organizations must establish and maintain data recovery practices sufficient to restore in-scope enterprise assets to a pre-incident and trusted state.",
+    "context": ["Control 11 Data Recovery. Establish and maintain data recovery practices sufficient to restore in-scope enterprise assets to a pre-incident and trusted state."]
+  },
+  {
+    "input": "What is required for Network Infrastructure Management under Control 12?",
+    "expected_output": "It requires establishing, implementing, and actively managing network devices to prevent attackers from exploiting vulnerable network services and access points.",
+    "context": ["Control 12 Network Infrastructure Management. Establish, implement, and actively manage (track, report, correct) network devices, in order to prevent attackers from exploiting vulnerable network services and access points."]
+  },
+  {
+    "input": "What is the purpose of Control 13: Network Monitoring and Defense?",
+    "expected_output": "The purpose is to operate processes and tooling to establish and maintain comprehensive network monitoring and defense against security threats.",
+    "context": ["Control 13 Network Monitoring and Defense. Operate processes and tooling to establish and maintain comprehensive network monitoring and defense against security threats across the enterprise's network infrastructure and user base."]
+  },
+  {
+    "input": "Why is Security Awareness and Skills Training (Control 14) important?",
+    "expected_output": "It is important to establish and maintain a security awareness program to influence behavior among the workforce to be security-conscious and properly skilled.",
+    "context": ["Control 14 Security Awareness and Skills Training. Establish and maintain a security awareness program to influence behavior among the workforce to be security-conscious and properly skilled to reduce cybersecurity risks to the enterprise."]
+  },
+  {
+    "input": "What does Service Provider Management (Control 15) involve?",
+    "expected_output": "It involves developing a process to evaluate service providers who hold sensitive data or are responsible for critical IT platforms, to ensure they protect data appropriately.",
+    "context": ["Control 15 Service Provider Management. Develop a process to evaluate service providers who hold sensitive data, or are responsible for an enterprise's critical IT platforms or processes, to ensure these providers are protecting those platforms and data appropriately."]
+  },
+  {
+    "input": "What is the main objective of Application Software Security (Control 16)?",
+    "expected_output": "The objective is to manage the security life cycle of in-house developed, hosted, or acquired software to prevent, detect, and remediate security weaknesses.",
+    "context": ["Control 16 Application Software Security. Manage the security life cycle of all in-house developed and hosted software, and acquired software, to prevent, detect, and remediate security weaknesses before they can impact the enterprise."]
+  },
+  {
+    "input": "What is required by Control 17 for Incident Response?",
+    "expected_output": "Control 17 requires establishing a program to develop and maintain an incident response capability to quickly detect, respond to, and recover from attacks.",
+    "context": ["Control 17 Incident Response Management. Establish a program to develop and maintain an incident response capability (e.g., policies, plans, procedures, defined roles, training, and communications) to prepare, detect, and quickly respond to an attack."]
+  },
+  {
+    "input": "What is the purpose of Penetration Testing in Control 18?",
+    "expected_output": "The purpose is to test the effectiveness and resiliency of enterprise assets by identifying and exploiting vulnerabilities in controls, simulating an attacker.",
+    "context": ["Control 18 Penetration Testing. Test the effectiveness and resiliency of enterprise assets through identifying and exploiting vulnerabilities in controls (simulating the objectives and actions of an attacker), and evaluating incident response capabilities."]
+  },
+  {
+    "input": "What are Implementation Groups (IGs) in the context of CIS Controls?",
+    "expected_output": "Implementation Groups (IGs) are prioritized categories (IG1, IG2, IG3) designed to help enterprises of different sizes and resources safely implement the CIS Controls.",
+    "context": ["Implementation Groups (IGs) are the recommended guidance to prioritize implementation of the CIS Critical Security Controls. They are divided into three groups: IG1, IG2, and IG3, based on the risk profile and resources of the enterprise."]
+  },
+  {
+    "input": "What is the overarching goal of the CIS Controls framework?",
+    "expected_output": "The overarching goal is to provide a prioritized, highly focused set of actions that form a defense-in-depth set of best practices to mitigate the most common attacks against systems.",
+    "context": ["The CIS Critical Security Controls are a recommended set of actions for cyber defense that provide specific and actionable ways to thwart the most pervasive attacks. They form a defense-in-depth set of best practices."]
+  }
+]
+ 

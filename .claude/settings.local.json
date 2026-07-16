@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($b=\"C:\\\\Users\\\\rwsawaftah.tr\\\\Desktop\\\\dar_wl\\\\rag_setup\\\\corp-ca-bundle.pem\"; $c=\"C:\\\\Users\\\\rwsawaftah.tr\\\\Desktop\\\\dar_wl\\\\rag_setup\\\\proxy-ca.crt\"; foreach\\($f in @\\($b,$c\\)\\){ if\\(Test-Path $f\\){ $txt=Get-Content $f -Raw; $n=\\([regex]::Matches\\($txt,'BEGIN CERTIFICATE'\\)\\).Count; Write-Output \\(\"{0}: exists, {1} bytes, {2} certs\" -f $f,\\(Get-Item $f\\).Length,$n\\) } else { Write-Output \\(\"{0}: MISSING\" -f $f\\) } })"
+    ]
+  }
+}
