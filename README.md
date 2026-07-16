@@ -108,15 +108,4 @@ Open [`notebooks/01_RAG_setup.ipynb`](notebooks/01_RAG_setup.ipynb), select this
 > layout model, and `hi_res` parsing of the full PDF takes a few minutes on CPU. Everything
 > is cached afterward.
 
-## Project layout
 
-```
-rag_setup/
-├── data/                        # CIS Controls v8 PDF (sample document)
-├── notebooks/
-│   └── 01_RAG_setup.ipynb       # full pipeline walkthrough (parse → … → answer)
-├── RAG_Pipeline.pptx            # teaching deck (conceptual companion to the notebook)
-├── main.py                      # placeholder entry point
-├── pyproject.toml               # dependencies + Python version
-└── uv.lock                      # pinned dependency versions
-```
